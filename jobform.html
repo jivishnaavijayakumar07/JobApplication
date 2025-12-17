@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Job Application Form</title>
+</head>
+<body>
+
+<h2 align="center">JOB APPLICATION FORM</h2>
+
+<div style="border:2px solid black; padding:15px; width:80%; margin:auto;">
+
+<form method="POST" action="form_php.php">
+
+<b>Personal Details</b><br><br>
+
+Full Name:
+<input type="text" name="full_name" required><br><br>
+
+Date of Birth:
+<input type="date" name="dob" required><br><br>
+
+Gender:
+<select name="gender" required>
+    <option>Male</option>
+    <option>Female</option>
+    <option>Other</option>
+</select><br><br>
+
+Father / Mother Name:
+<input type="text" name="parent_name"><br><br>
+
+<b>Contact Details</b><br><br>
+
+Email:
+<input type="email" name="email" required><br><br>
+
+Phone Number:
+<input type="tel" name="phone" required><br><br>
+
+Address:
+<textarea name="address" rows="3"></textarea><br><br>
+
+<b>Education Details</b><br><br>
+
+Highest Qualification:
+<select name="qualification" required>
+    <option>10th</option>
+    <option>12th</option>
+    <option>Diploma</option>
+    <option>Undergraduate</option>
+    <option>Postgraduate</option>
+    <option>PhD</option>
+</select><br><br>
+
+Institution Name:
+<input type="text" name="institution"><br><br>
+
+Year of Passing:
+<input type="number" name="year_passing"><br><br>
+
+<b>Job Related Details</b><br><br>
+
+Position Applying For:
+<select name="position" required>
+    <option>Full Stack Developer</option>
+    <option>Graphic Designer</option>
+    <option>HR Assistant</option>
+    <option>Digital Marketing Executive</option>
+    <option>Office Coordinator</option>
+</select><br><br>
+
+<b>Select Your Skills</b><br>
+<input type="checkbox" name="skills[]" value="HTML/CSS/JS"> HTML / CSS / JS<br>
+<input type="checkbox" name="skills[]" value="Python/Java/C"> Python / Java / C<br>
+<input type="checkbox" name="skills[]" value="SQL/Database"> SQL / Database<br>
+<input type="checkbox" name="skills[]" value="Team Leadership"> Team Leadership<br>
+<input type="checkbox" name="skills[]" value="Communication Skills"> Communication Skills<br><br>
+
+Professional Skills:
+<textarea name="professional_skills" rows="3"></textarea><br><br>
+
+Experience (Years):
+<input type="number" name="experience" min="0"><br><br>
+
+<input type="checkbox" required> I confirm that all information provided is true.<br><br>
+
+<center>
+<button type="submit" name="submit">Submit Application</button>
+</center>
+
+</form>
+
+</div>
+
+</body>
+</html>
